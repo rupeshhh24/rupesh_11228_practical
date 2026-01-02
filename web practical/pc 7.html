@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced CSS Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Body styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header with background image */
+        header {
+            height: 150px;
+            background-image: url('https://via.placeholder.com/800x150');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            color: white;
+            line-height: 150px;
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 2px solid #333;
+        }
+
+        /* Container with box model */
+        .container {
+            width: 80%;
+            margin: 20px auto; /* margin */
+            padding: 20px; /* padding */
+            border: 2px solid #333; /* border */
+            background-color: #e6f2ff;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
+        }
+
+        /* Section styling */
+        section {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #aaa;
+            background-color: #fff;
+        }
+
+        /* Box model demo box */
+        .box {
+            width: 200px;
+            height: 100px;
+            margin: 10px;
+            padding: 15px;
+            border: 3px dashed #ff6600;
+            background-color: #ffffcc;
+            text-align: center;
+        }
+
+        /* Footer styling */
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            border-top: 2px solid #333;
+            background-color: #cce6ff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header with background image -->
+    <header>
+        My Stylish Webpage
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>Box Model Example</h2>
+            <p style="color: purple; font-weight: bold;">
+                This paragraph uses <b>Inline CSS</b> for color and font-weight.
+            </p>
+            <div class="box">
+                This is a box demonstrating <b>margin

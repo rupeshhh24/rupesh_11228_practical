@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Table Layout</title>
+</head>
+<body>
+
+    <h1>Student Information Table</h1>
+
+    <table border="1" align="center" cellpadding="10" cellspacing="0" width="60%">
+        
+        <!-- Table Caption -->
+        <caption><b>Student Academic Details</b></caption>
+
+        <!-- Table Header Row -->
+        <tr align="center">
+            <th rowspan="2">Roll No</th>
+            <th rowspan="2">Name</th>
+            <th colspan="3">Marks</th>
+        </tr>
+
+        <!-- Sub Header Row -->
+        <tr align="center">
+            <th>C</th>
+            <th>Maths</th>
+            <th>HTML</th>
+        </tr>
+
+        <!-- Table Data Rows -->
+        <tr align="center">
+            <td>101</td>
+            <td align="left">Rahul</td>
+            <td>85</td>
+            <td>90</td>
+            <td>88</td>
+        </tr>
+
+        <tr align="center">
+            <td>102</td>
+            <td align="left">Anita</td>
+            <td>78</td>
+            <td>82</td>
+            <td>80</td>
+        </tr>
+
+        <!-- Merged Cell Row -->
+        <tr align="center">
+            <td colspan="2"><b>Total Students</b></td>
+            <td colspan="3">2</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

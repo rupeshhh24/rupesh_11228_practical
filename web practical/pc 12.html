@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conditional Statements and Loops</title>
+</head>
+<body>
+<h2>Conditional Statements and Looping Demo</h2>
+<button onclick="demo()">Click to Run</button>
+<p id="output"></p>
+
+<script>
+    function demo() {
+        var text = "";
+        var num = 5;
+        
+        if (num > 0) {
+            text += "Number is Positive<br>";
+        } else {
+            text += "Number is Negative<br>";
+        }
+
+        text += "<br>For Loop Output:<br>";
+        for (var i = 1; i <= 5; i++) {
+            text += i + " ";
+        }
+
+        text += "<br><br>While Loop Output:<br>";
+        var j = 1;
+        while (j <= 7) {
+            text += j + " ";
+            j++;
+        }
+
+        text += "<br><br>Do While Loop Output:<br>";
+        var k = 1;
+        do {
+            text += k + " ";
+            k++;
+        } while (k <= 10);
+
+        document.getElementById("output").innerHTML = text;
+    }
+</script>
+</body>
+</html>

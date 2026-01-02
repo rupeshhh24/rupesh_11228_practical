@@ -1,0 +1,35 @@
+/* External CSS */
+body {
+    background-color: #f0f8ff;
+    font-family: Verdana, sans-serif;
+}
+
+h2 {
+    color: darkgreen;
+    margin-top: 20px;
+}
+
+p.external {
+    color: blue;
+    font-size: 16px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin: 20px auto;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+}

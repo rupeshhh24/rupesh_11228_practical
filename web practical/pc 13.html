@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Function and Scope Demonstration</title>
+</head>
+<body>
+<h2>User Defined Function & Scope Demo</h2>
+<button onclick="showScope()">Click Me</button>
+<p id="output"></p>
+
+<script>
+    
+    var a = 10;
+    let b = 20;
+    const c = 30;
+
+    function showScope() {
+        var x = 100;   
+        let y = 200;   
+        const z = 300; 
+
+        let text = "";
+        text += "Inside Function:<br>";
+        text += "x = " + x + "<br>";
+        text += "y = " + y + "<br>";
+        text += "z = " + z + "<br><br>";
+
+        if (true) {
+            var p = 1;   
+            let q = 2;   
+            const r = 3; 
+
+            text += "Inside Block:<br>";
+            text += "p = " + p + "<br>";
+            text += "q = " + q + "<br>";
+            text += "r = " + r + "<br><br>";
+        }
+        text += "Outside Block but Inside Function:<br>";
+        text += "p = " + p + "<br>";   
+        
+        document.getElementById("output").innerHTML = text;
+    }
+</script>
+</body>
+</html>

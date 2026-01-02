@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show and Hide Elements</title>
+
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h2 id="text">This text can be shown or hidden</h2>
+
+<script>
+    var element = document.getElementById("text");
+
+    element.classList.add("hidden");
+
+    element.classList.remove("hidden");
+    
+    element.classList.toggle("highlight");
+</script>
+
+</body>
+</html>

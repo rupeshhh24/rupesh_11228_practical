@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener Demo</title>
+</head>
+<body>
+
+<h2 id="box">Move mouse or press a key</h2>
+
+<script>
+    var box = document.getElementById("box");
+
+    function mouseAction() {
+        box.innerHTML = "Mouse is over the text";
+    }
+
+    box.addEventListener("mouseover", mouseAction);
+
+    function keyAction() {
+        alert("Key pressed on keyboard");
+    }
+
+    document.addEventListener("keydown", keyAction);
+
+    setTimeout(function () {
+        box.removeEventListener("mouseover", mouseAction);
+        box.innerHTML = "Mouse event removed";
+    }, 5000);
+</script>
+
+</body>
+</html>

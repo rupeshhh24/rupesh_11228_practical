@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Universal Selector - applies to all elements */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Class Selector - elements with class="highlight" */
+        .highlight {
+            background-color: yellow;
+            padding: 5px;
+        }
+
+        /* ID Selector - element with id="unique" */
+        #unique {
+            color: white;
+            background-color: darkblue;
+            padding: 5px;
+        }
+
+        /* Descendant Selector - p inside section */
+        section p {
+            font-size: 16px;
+            color: green;
+        }
+
+        /* Group Selector - h1 and h2 */
+        h1, h2 {
+            text-align: center;
+            color: darkred;
+            margin-bottom: 10px;
+        }
+
+        /* Optional - body styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Selectors Demo</h1>
+    <h2>Using Different Selectors</h2>
+
+    <!-- Universal selector example -->
+    <p>This paragraph is affected by the <b>universal selector</b>.</p>
+
+    <!-- Class selector example -->
+    <p class="highlight">This paragraph uses the <b>class selector</b> (.highlight).</p>
+
+    <!-- ID selector example -->
+    <p id="unique">This paragraph uses the <b>ID selector</b> (#unique).</p>
+
+    <!-- Descendant selector example -->
+    <section>
+        <p>This paragraph inside a section uses the <b>descendant selector</b> (section p).</p>
+    </section>
+
+    <!-- Group selector example -->
+    <h1>Another H1 Heading</h1>
+    <h2>Another H2 Heading</h2>
+
+</body>
+</html>

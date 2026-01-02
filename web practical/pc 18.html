@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create and Manipulate Elements</title>
+</head>
+<body>
+
+<h2>DOM Element Manipulation</h2>
+
+<div id="container">
+    <p id="para">Original Paragraph</p>
+</div>
+
+<script>
+    // 1. Create a new element
+    var newElement = document.createElement("p");
+    newElement.innerHTML = "This paragraph is created using JavaScript";
+
+    // 2. Append (add) the new element as child
+    var parent = document.getElementById("container");
+    parent.appendChild(newElement);
+
+    // 3. Modify existing child element
+    var p = document.getElementById("para");
+    p.innerHTML = "I am RUPESH SINGH";
+
+    // 4. Remove a child element
+    parent.removeChild(newElement);
+</script>
+
+</body>
+</html>

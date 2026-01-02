@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation </title>
+</head>
+<body>
+
+<h2 id="heading">Original Heading</h2>
+
+<p class="text">Original paragraph text.</p>
+
+<script>
+    
+    var h = document.getElementById("heading");
+    h.innerHTML = "Heading changed using getElementById()";
+
+    var p = document.querySelector(".text");
+    p.innerHTML = "Paragraph changed using querySelector()";
+</script>
+
+</body>
+</html>

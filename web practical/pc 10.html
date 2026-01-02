@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Div and Span Layout Example</title>
+    
+    <style>
+        /* Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f8ff;
+        }
+
+        /* Container div */
+        .container {
+            width: 80%;
+            margin: auto;
+            border: 2px solid #333;
+            padding: 20px;
+            background-color: #e6f2ff;
+        }
+
+        /* Header div */
+        .header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+
+        /* Content div */
+        .content {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+        }
+
+        /* Using span inside a paragraph */
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Footer div */
+        .footer {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            text-align: center;
+        }
+
+        /* Multiple divs in row using float */
+        .box {
+            width: 30%;
+            background-color: #ffffcc;
+            border: 1px solid #999;
+            padding: 10px;
+            margin: 10px 1%;
+            float: left;
+            text-align: center;
+        }
+
+        /* Clear floats */
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            Div and Span Layout Example
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <p>
+                This paragraph demonstrates the use of a 
+                <span class="highlight">span element</span> for highlighting text.
+            </p>
+
+            <!-- Boxes using div -->
+            <div class="clearfix">
+                <div class="box">Box 1</div>
+                <div class="box">Box 2</div>
+                <div class="box">Box 3</div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            &copy; 2025 Div and Span Demo
+        </div>
+    </div>
+
+</body>
+</html>
